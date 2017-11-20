@@ -4,3 +4,4 @@ This will probably be the main point of reference on where the project is. I wil
 
 
 [TODO](https://github.com/lyubolp/Impress/wiki/TODO:)
+[Bug list](https://github.com/lyubolp/Impress/issues)
