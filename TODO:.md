@@ -1,5 +1,8 @@
-This page lists all the functions and other small things that should be done:
+Тук ще са функции, които не са в процес на разработка
 
-**Features:**
-* Ability to resize fonts
-* Add captions to imgages
+**Функции:**
+* Възможност за промяна размер на шрифт
+* Добавяне на caption към текст
+* Добавяне на фон на текстово поле
+* Добавяне на изображение за фон на слайд
+* Добавяне на аудио/видео
